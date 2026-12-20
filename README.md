@@ -26,7 +26,7 @@ lua tests/run.lua all --junit wpi-results.xml
 - [Installation and controls](docs/INSTALL.md): isolated FiveM resource and optional PowerShell lab.
 - [Architecture](docs/ARCHITECTURE.md): states, entity identity, concurrency, recovery, diagnostics and trade-offs.
 - [Protocol](docs/PROTOCOL.md): packet directions, revisions, server observations and client presentation.
-- [Verification](docs/VERIFICATION.md): completed testing and the remaining native FiveM gates.
+- [Verification](docs/VERIFICATION.md): portable and mocked test results, with the checks required for live FiveM.
 - [Provenance](docs/PROVENANCE.md): source boundaries and contribution disclosure.
 
 ## Key engineering decisions

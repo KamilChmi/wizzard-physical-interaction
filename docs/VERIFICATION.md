@@ -10,7 +10,7 @@
 | 6. Actual two-client multiplayer | Pending. No independent pair of FiveM clients was available. Visuals, timing/offset calibration, attachment physics and network ownership migration are not verified. |
 | 7. Standalone GitHub Actions | [Windows/Linux run](https://github.com/KamilChmi/wizzard-physical-interaction/actions/runs/50603582363): 99/99 Lua cases per OS, 19 Lua files parsed, and the synthetic PowerShell installer checks passed. This does not launch FXServer or FiveM. |
 | Historical portfolio CI | [Historical Windows/Linux run](https://github.com/KamilChmi/KamilChmi/actions/runs/48812869540). Hosted runs cover portable Lua tests and synthetic installer fixtures, not FiveM. See [the standalone workflow](../.github/workflows/wizzard-physical-interaction.yml) for the current configuration. |
-| 8. Owner LIVE | No accepted FiveM run, screenshots, clips or measured native performance are supplied. |
+| 8. Recorded FiveM session | No live FiveM session or native performance measurement is documented. |
 
 The local Linux recheck used official Lua 5.4.9 and PowerShell 7.5.13. The mocked platform test also checks that the operation refuses to approve loading if the adapter cannot read valid velocity. OneSync observations are not authoritative proof of a streamed entity’s native motion or attachment transform. Reproduce the Lua tests locally or see the hosted logs and JUnit report.
 
