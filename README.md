@@ -2,9 +2,9 @@
 
 [![Windows and Linux CI](https://github.com/KamilChmi/wizzard-physical-interaction/actions/workflows/wizzard-physical-interaction.yml/badge.svg?branch=main)](https://github.com/KamilChmi/wizzard-physical-interaction/actions/runs/50603582363)
 
-I commissioned this Lua sample to demonstrate a server-side design problem: when two players reach for the same case, only one reservation may succeed. The state machine keeps the case tied to its network identity through carry, placement, storage and transfer. Portable and mocked tests verify those contracts; I have not verified them in a live FiveM session.
+I commissioned this Lua sample to show how the server can resolve two players reaching for the same case: the first valid reservation wins. The state machine tracks that same entity through carrying, placement, storage and transfer.
 
-**Lua / CfxLua / OneSync · Public source · 99 automated cases passed on Windows and Linux**
+**Lua / CfxLua / OneSync · 99 portable and mocked cases passed on each of Windows and Linux**
 
 [Read the state machine](resources/wizzard_interaction/core/interaction.lua) · [Inspect the test suites](tests/) · [CI results: 99 tests per OS](https://github.com/KamilChmi/wizzard-physical-interaction/actions/runs/50603582363)
 
@@ -52,6 +52,6 @@ tools/lua/                pinned CI toolchain build recipe
 .github/workflows/        hosted Lua matrix, not a FiveM runtime test
 ~~~
 
-**Evidence boundary.** Portable logic and mocked adapters do not verify GTA physics, native animation or a live two-client session. The isolated lab uses stock models at runtime, does not bundle game assets and requires OneSync; logical server ownership is distinct from control of a streamed entity. No production anti-cheat, framework, database or persistent inventory is supplied.
+The automated results cover portable Lua and mocked adapters. [Verification](docs/VERIFICATION.md) distinguishes those results from live FiveM behavior, including physics and two-client operation.
 
 This sample does not contain Imperial Fire Department, Imperial Roleplay or FORSAKEN source or assets. [Provenance and license scope](docs/PROVENANCE.md).
