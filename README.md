@@ -55,3 +55,7 @@ tools/lua/                pinned CI toolchain build recipe
 The automated results cover portable Lua and mocked adapters. [Verification](docs/VERIFICATION.md) distinguishes those results from live FiveM behavior, including physics and two-client operation.
 
 This sample does not contain Imperial Fire Department, Imperial Roleplay or FORSAKEN source or assets. [Provenance and license scope](docs/PROVENANCE.md).
+
+### Join the conversation
+
+Discuss physical interactions and follow development across my games in the [official WIZZARD Interactive Discord](https://discord.gg/K6xVHGqWfK).
